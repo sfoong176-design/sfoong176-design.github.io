@@ -1097,49 +1097,14 @@
                     `<strong>${title}</strong><br>` +
                     `<a href="tel:${cleanPhone}" style="display:inline-block; margin-top:6px; background:#ff5722; color:#fff; padding:4px 10px; border-radius:4px; font-weight:bold; text-decoration:none;">📞 ${phone} 즉시연결</a>` +
                     `</div>`
-                )
-                .openOn(map);
-
-            if (controlsContainer) {
-                controlsContainer.querySelectorAll(".gu-btn").forEach(b => b.classList.remove("active"));
-            }
-            if (btnElement) btnElement.classList.add("active");
-        }
-
-        if (controlsContainer) {
-            controlsContainer.innerHTML = "";
-
-            const allBtn = document.createElement("button");
-            allBtn.className = "gu-btn active";
-            allBtn.textContent = `${region} 전체`;
-            allBtn.onclick = function () {
-                focusLocation(activeData.center[0], activeData.center[1], `${region} 전체 출동권역`, activeData.zoom, allBtn);
-            };
-            controlsContainer.appendChild(allBtn);
-
-            activeData.points.forEach(pt => {
-                const btn = document.createElement("button");
-                btn.className = "gu-btn";
-                btn.textContent = pt.name.replace(" 출동 거점", "").replace(" 거점", "");
-                btn.onclick = function () {
-                    focusLocation(pt.lat, pt.lng, pt.name, 13, btn);
-                };
-                controlsContainer.appendChild(btn);
-            });
-        }
-    }
-});
-
-
-
--------------------------------
+              
 <!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="인천시 전 지역 하수구막힘, 싱크대막힘, 변기막힘, 배관고압세척 24시 긴급출동 전문업체. 최신 내시경 장비 완비, 뚫지 못하면 0원. 즉시 상담 010-7714-3650">
-    <meta name="keywords" content="인천하수구막힘, 인천싱크대막힘, 인천변기막힘, 인천고압세척, 부평구하수구, 남동구하수구, 서구하수구, 연수구하수구, 미추홀구하수구, 계양구하수구, 중구하수구, 동구하수구, 010-7714-3650">
+    <meta name="description" content="서울시 경기도 전 지역 하수구막힘, 싱크대막힘, 변기막힘, 배관고압세척 24시 긴급출동 전문업체. 최신 내시경 장비 완비, 뚫지 못하면 0원. 즉시 상담 010-7714-3650">
+    <meta name="keywords" content="하수구막힘, 싱크대막힘, 변기막힘, 고압세척, 부평구하수구, 남동구하수구, 서구하수구, 연수구하수구, 미추홀구하수구, 계양구하수구, 중구하수구, 동구하수구, 010-7714-3650">
     <title> 하수구막힘 24시 긴급출동 해결센터 | 010-7714-3650</title>
     
     <!-- Leaflet 지도 라이브러리 (API 키 없이 무료 작동, 무결점 보장) -->
